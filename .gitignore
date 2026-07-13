@@ -1,0 +1,12 @@
+# Tableau temp / recovery files
+*.twbr
+~*.tw*
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
