@@ -149,8 +149,8 @@ This project deliberately moves away from generic, cluttered dashboards in favor
 .
 ├── assets/        # Dashboard screenshots and design assets
 ├── data/          # Raw workforce table
-├── R/             # EDA and feature-binning scripts
-└── dashboard/     # Tableau workbook
+├── scripts/       # EDA and feature-binning scripts in R
+└── tableau/       # Tableau workbook
 ```
 
 ---
